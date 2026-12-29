@@ -57,8 +57,11 @@ cp .env.example .env.local
 
 Set **one** server-side LLM key (never prefix with `VITE_`):
 
-- `GEMINI_API_KEY` (default model: `gemini-2.0-flash`)
+- `GROQ_API_KEY` (default model: `openai/gpt-oss-120b`)
+- **or** `GEMINI_API_KEY` (default model: `gemini-2.0-flash`)
 - **or** `OPENAI_API_KEY` (default model: `gpt-4o-mini`)
+
+*(Optional Indian-language Text-to-Speech)* Add `SARVAM_API_KEY` (uses **Sarvam AI Bulbul** via `/api/tts` for natural English, Telugu, and Hindi voices, automatically falling back to browser speech synthesis if omitted).
 
 ## 4. Connect Supabase (Optional PostgreSQL)
 
@@ -97,9 +100,10 @@ git push -u origin main
 ```text
 voicesahay/
 ├── api/                         # Vercel-compatible serverless API routes
-│   ├── chat.ts                  # RAG + Gemini/OpenAI + Demo Mode handler
-│   ├── health.ts                # Runtime AI / Supabase status endpoint
-│   └── schemes.ts               # Search/filter verified schemes API
+│   ├── chat.ts                  # RAG + Groq/Gemini/OpenAI + Demo Mode handler
+│   ├── health.ts                # Runtime AI / Sarvam / Supabase status endpoint
+│   ├── schemes.ts               # Search/filter verified schemes API
+│   └── tts.ts                   # Sarvam AI Bulbul TTS (EN/TE/HI) endpoint
 ├── server/
 │   └── index.ts                 # Optional local Node.js API server
 ├── supabase/

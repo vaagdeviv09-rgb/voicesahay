@@ -19,7 +19,7 @@ import { SoundWave } from '../components/SoundWave';
 import { useApp } from '../context/AppContext';
 import { CATEGORY_META, OFFICIAL_PORTALS, VERIFIED_SCHEMES } from '../data/schemes';
 import { UI_COPY } from '../data/translations';
-import { speakText } from '../services/voiceService';
+import { speakTextSmart } from '../services/voiceService';
 import type { BeneficiaryCategory } from '../types';
 
 export function Home() {
@@ -32,7 +32,7 @@ export function Home() {
 
   const handleHeroPreview = () => {
     setPreviewPlaying(true);
-    speakText(
+    void speakTextSmart(
       language === 'te'
         ? 'నమస్కారం. నేను VoiceSahay. మీరు ఏ ప్రభుత్వ పథకం గురించి తెలుసుకోవాలనుకుంటున్నారు? మాట్లాడటానికి స్టార్ట్ టాకింగ్ బటన్ నొక్కండి.'
         : language === 'hi'

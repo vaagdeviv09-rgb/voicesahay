@@ -41,11 +41,17 @@ export function About() {
       {/* Live system status panel (transparent for hackathon evaluators) */}
       <div className="mt-10 rounded-2xl border border-mist-border bg-mist-soft p-7">
         <h2 className="text-base font-semibold text-pine">Platform Configuration Status</h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-3 text-sm">
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 text-sm">
           <div className="rounded-xl border border-mist-border bg-white p-4">
             <p className="text-xs text-pine-muted">AI Guidance Mode</p>
             <p className="mt-1 font-semibold text-pine">
-              {health.aiMode === 'live-ai' ? 'Live AI Connected' : 'Demo Mode (Verified RAG)'}
+              {health.aiMode === 'live-ai' ? health.aiProvider : 'Demo Mode (Verified RAG)'}
+            </p>
+          </div>
+          <div className="rounded-xl border border-mist-border bg-white p-4">
+            <p className="text-xs text-pine-muted">Voice Output (TTS)</p>
+            <p className="mt-1 font-semibold text-pine">
+              {health.sarvamConfigured ? 'Sarvam AI Bulbul (EN/TE/HI)' : 'Browser Speech Synthesis'}
             </p>
           </div>
           <div className="rounded-xl border border-mist-border bg-white p-4">

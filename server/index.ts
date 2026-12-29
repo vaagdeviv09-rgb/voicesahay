@@ -1,8 +1,9 @@
 import http from 'node:http';
 import { URL } from 'node:url';
-import chatHandler from '../api/chat';
-import schemesHandler from '../api/schemes';
-import healthHandler from '../api/health';
+import chatHandler from '../api/chat.ts';
+import schemesHandler from '../api/schemes.ts';
+import healthHandler from '../api/health.ts';
+import ttsHandler from '../api/tts.ts';
 
 const PORT = Number(process.env.PORT || 3001);
 
@@ -53,6 +54,15 @@ const server = http.createServer(async (req, res) => {
       rawBody += chunk;
     }
     await chatHandler({ method: req.method, body: rawBody }, wrapRes);
+    return;
+  }
+
+  if (url.pathname === '/api/tts') {
+    let rawBody = '';
+    for await (const chunk of req) {
+      rawBody += chunk;
+    }
+    await ttsHandler({ method: req.method, body: rawBody }, wrapRes);
     return;
   }
 

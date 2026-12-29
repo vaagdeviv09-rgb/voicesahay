@@ -1,4 +1,4 @@
-import type { GovernmentScheme } from '../types';
+import type { GovernmentScheme } from '../types/index.ts';
 
 export const INDIAN_STATES = [
   'All India',

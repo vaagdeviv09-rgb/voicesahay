@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Accessibility, Contrast, Type, Volume2, ZapOff, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import { speakText } from '../services/voiceService';
+import { speakTextSmart } from '../services/voiceService';
 import type { FontScale } from '../types';
 
 export function AccessibilityControls() {
@@ -12,7 +12,7 @@ export function AccessibilityControls() {
     const main = document.getElementById('main-content');
     const summary = main?.querySelector('h1')?.textContent || 'Welcome to VoiceSahay.';
     const sub = main?.querySelector('p')?.textContent || '';
-    speakText(`${summary}. ${sub}`, language);
+    void speakTextSmart(`${summary}. ${sub}`, language);
   };
 
   const fontOptions: Array<{ value: FontScale; label: string }> = [

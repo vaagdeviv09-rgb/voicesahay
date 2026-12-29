@@ -1,4 +1,4 @@
-import { INDIAN_STATES, VERIFIED_SCHEMES } from '../data/schemes';
+import { INDIAN_STATES, VERIFIED_SCHEMES } from '../data/schemes.ts';
 import type {
   BeneficiaryCategory,
   ChatRequest,
@@ -6,7 +6,7 @@ import type {
   GovernmentScheme,
   Language,
   SchemeReference,
-} from '../types';
+} from '../types/index.ts';
 
 const SENSITIVE_PATTERN =
   /\b(otp|one time password|pin|atm pin|cvv|password|bank password|mpin|aadhaar otp|biometric)\b/i;

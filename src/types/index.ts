@@ -124,6 +124,8 @@ export interface HealthStatus {
   status: 'ok';
   aiMode: 'live-ai' | 'demo';
   aiProvider: string;
+  sarvamConfigured?: boolean;
+  ttsProvider?: string;
   supabaseConfigured: boolean;
   schemesCount: number;
   lastUpdated: string;

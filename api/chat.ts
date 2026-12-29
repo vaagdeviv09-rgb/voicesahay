@@ -1,5 +1,5 @@
-import { generateContextualDemoReply, retrieveRelevantSchemes } from '../src/services/localRagEngine';
-import type { ChatRequest, ChatResponse, Language } from '../src/types';
+import { generateContextualDemoReply, retrieveRelevantSchemes } from '../src/services/localRagEngine.ts';
+import type { ChatRequest, ChatResponse, Language } from '../src/types/index.ts';
 
 interface ApiRequest {
   method?: string;
@@ -30,7 +30,7 @@ function buildSystemPrompt(language: Language, ragContext: string): string {
   const langName = language === 'te' ? 'Telugu' : language === 'hi' ? 'Hindi' : 'English';
   return [
     `You are VoiceSahay, a calm, empathetic, voice-first AI guide helping Indian citizens (senior citizens, women, parents/guardians of children with disabilities, and persons with disabilities) understand verified government welfare schemes.`,
-    `Respond in simple, conversational ${langName} suitable for being read aloud over a voice call (keep answers concise: 2–5 short sentences).`,
+    `Respond in simple, conversational ${langName} suitable for being read aloud over a voice call (keep answers concise: 2–5 short sentences). Do not use markdown formatting such as **bold**, asterisks, bullet symbols, or headings — write plain natural sentences.`,
     `STRICT RULES:`,
     `1. Clearly remember you are an AI guide, never an official government representative.`,
     `2. NEVER ask for OTPs, passwords, bank PINs, CVVs, or Aadhaar authentication credentials.`,
@@ -69,6 +69,36 @@ async function callGemini(apiKey: string, req: ChatRequest, ragContext: string):
     candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
   };
   return data.candidates?.[0]?.content?.parts?.[0]?.text?.trim() ?? null;
+}
+
+async function callGroq(apiKey: string, req: ChatRequest, ragContext: string): Promise<string | null> {
+  const model = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
+  const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${apiKey}`,
+    },
+    body: JSON.stringify({
+      model,
+      temperature: 0.3,
+      max_tokens: 600,
+      messages: [
+        { role: 'system', content: buildSystemPrompt(req.language, ragContext) },
+        ...req.history.slice(-8).map((item) => ({
+          role: item.role === 'assistant' ? 'assistant' : 'user',
+          content: item.text,
+        })),
+        { role: 'user', content: req.message },
+      ],
+    }),
+  });
+
+  if (!response.ok) return null;
+  const data = (await response.json()) as {
+    choices?: Array<{ message?: { content?: string } }>;
+  };
+  return data.choices?.[0]?.message?.content?.trim() ?? null;
 }
 
 async function callOpenAI(apiKey: string, req: ChatRequest, ragContext: string): Promise<string | null> {
@@ -141,6 +171,7 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
     )
     .join('\n');
 
+  const groqKey = process.env.GROQ_API_KEY;
   const geminiKey = process.env.GEMINI_API_KEY;
   const openAiKey = process.env.OPENAI_API_KEY;
 
@@ -148,7 +179,10 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
     let liveReply: string | null = null;
     let provider = '';
 
-    if (geminiKey) {
+    if (groqKey) {
+      liveReply = await callGroq(groqKey, chatRequest, ragContext);
+      provider = 'Groq + Verified RAG';
+    } else if (geminiKey) {
       liveReply = await callGemini(geminiKey, chatRequest, ragContext);
       provider = 'Gemini + Verified RAG';
     } else if (openAiKey) {

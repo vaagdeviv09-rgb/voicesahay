@@ -9,7 +9,7 @@ import {
   Volume2,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import { speakText } from '../services/voiceService';
+import { speakTextSmart } from '../services/voiceService';
 import type { GovernmentScheme } from '../types';
 
 interface SchemeCardProps {
@@ -25,7 +25,7 @@ export function SchemeCard({ scheme }: SchemeCardProps) {
   const benefits = scheme.benefits[language] || scheme.benefits.en;
 
   const handleReadAloud = () => {
-    speakText(`${name}. ${description}. Benefits: ${benefits}`, language);
+    void speakTextSmart(`${name}. ${description}. Benefits: ${benefits}`, language);
   };
 
   return (

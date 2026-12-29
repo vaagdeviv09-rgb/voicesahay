@@ -1,5 +1,5 @@
-import { VERIFIED_SCHEMES } from '../src/data/schemes';
-import type { AssistanceType, BeneficiaryCategory, GovernmentLevel } from '../src/types';
+import { VERIFIED_SCHEMES } from '../src/data/schemes.ts';
+import type { AssistanceType, BeneficiaryCategory, GovernmentLevel } from '../src/types/index.ts';
 
 interface ApiRequest {
   method?: string;

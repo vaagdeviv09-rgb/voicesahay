@@ -5,7 +5,7 @@ import {
   isSpeechRecognitionSupported,
   isSpeechSynthesisSupported,
   requestMicrophoneStream,
-  speakText,
+  speakTextSmart,
   stopSpeaking,
   type SpeechRecognitionInstance,
 } from '../services/voiceService';
@@ -199,7 +199,7 @@ export function useVoiceAssistant({
         }
 
         setStatus('speaking');
-        const speakResult = speakText(response.reply, languageRef.current, {
+        const speakResult = await speakTextSmart(response.reply, languageRef.current, {
           onEnd: () => {
             if (continueVoice && activeSessionRef.current && !isMutedRef.current) {
               window.setTimeout(() => {
@@ -383,11 +383,11 @@ export function useVoiceAssistant({
 
   const repeatLastAnswer = useCallback(() => {
     const lastAssistant = [...messagesRef.current].reverse().find((m) => m.role === 'assistant');
-    if (!lastAssistant || !isSpeechSynthesisSupported()) return;
+    if (!lastAssistant) return;
 
     stopRecognition();
     setStatus('speaking');
-    speakText(lastAssistant.text, lastAssistant.language, {
+    void speakTextSmart(lastAssistant.text, lastAssistant.language, {
       onEnd: () => {
         if (activeSessionRef.current && !isMutedRef.current) {
           startListeningLoop();

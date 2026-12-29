@@ -104,10 +104,99 @@ function pickBestVoice(language: Language): SpeechSynthesisVoice | null {
   );
 }
 
+let activeAudio: HTMLAudioElement | null = null;
+let activeAudioUrl: string | null = null;
+let activeSpeechToken = 0;
+
 export function stopSpeaking(): void {
+  activeSpeechToken += 1;
+  if (activeAudio) {
+    try {
+      activeAudio.pause();
+      activeAudio.currentTime = 0;
+    } catch {
+      // Ignore
+    }
+    activeAudio = null;
+  }
+  if (activeAudioUrl) {
+    URL.revokeObjectURL(activeAudioUrl);
+    activeAudioUrl = null;
+  }
   if (isSpeechSynthesisSupported()) {
     window.speechSynthesis.cancel();
   }
+}
+
+export async function speakTextSmart(
+  text: string,
+  language: Language,
+  options: {
+    rate?: number;
+    onStart?: () => void;
+    onEnd?: () => void;
+    onError?: () => void;
+  } = {}
+): Promise<{ supported: boolean; usedFallbackVoice: boolean; provider: 'sarvam' | 'browser' }> {
+  stopSpeaking();
+  const token = activeSpeechToken;
+
+  // 1. Try Sarvam AI Bulbul TTS via backend /api/tts for natural Indian voices
+  try {
+    const res = await fetch('/api/tts', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text, language }),
+    });
+
+    if (token !== activeSpeechToken) {
+      return { supported: true, usedFallbackVoice: false, provider: 'sarvam' };
+    }
+
+    if (res.ok && res.headers.get('content-type')?.includes('application/json')) {
+      const data = (await res.json()) as { audioBase64?: string; mimeType?: string };
+      if (data.audioBase64) {
+        const binary = atob(data.audioBase64);
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i += 1) {
+          bytes[i] = binary.charCodeAt(i);
+        }
+        const blob = new Blob([bytes], { type: data.mimeType || 'audio/wav' });
+        const url = URL.createObjectURL(blob);
+        const audio = new Audio(url);
+        activeAudio = audio;
+        activeAudioUrl = url;
+
+        audio.onplay = () => {
+          if (token === activeSpeechToken) options.onStart?.();
+        };
+        audio.onended = () => {
+          if (token === activeSpeechToken) {
+            stopSpeaking();
+            options.onEnd?.();
+          }
+        };
+        audio.onerror = () => {
+          if (token === activeSpeechToken) {
+            stopSpeaking();
+            options.onError?.();
+          }
+        };
+
+        await audio.play();
+        return { supported: true, usedFallbackVoice: false, provider: 'sarvam' };
+      }
+    }
+  } catch {
+    // Gracefully fall back to browser speech synthesis
+  }
+
+  if (token !== activeSpeechToken) {
+    return { supported: true, usedFallbackVoice: false, provider: 'browser' };
+  }
+
+  const fallback = speakText(text, language, options);
+  return { ...fallback, provider: 'browser' };
 }
 
 export function speakText(

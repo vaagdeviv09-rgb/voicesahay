@@ -36,6 +36,8 @@ export async function fetchHealthStatus(): Promise<HealthStatus> {
     status: 'ok',
     aiMode: 'demo',
     aiProvider: 'Local Verified RAG Demo Mode',
+    sarvamConfigured: false,
+    ttsProvider: 'Browser Speech Synthesis',
     supabaseConfigured: Boolean(import.meta.env.VITE_SUPABASE_URL && import.meta.env.VITE_SUPABASE_ANON_KEY),
     schemesCount: 18,
     lastUpdated: '2026-12-30',
