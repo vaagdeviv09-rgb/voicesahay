@@ -119,7 +119,7 @@ export function useVoiceAssistant({
         const next = [...prev, msg];
         if (saveHistory) {
           try {
-            localStorage.setItem('voicesahay.history', JSON.stringify(next.slice(-30)));
+            localStorage.setItem('suvidhaai.history', JSON.stringify(next.slice(-30)));
           } catch {
             // Ignore
           }
@@ -414,7 +414,7 @@ export function useVoiceAssistant({
     setErrorMessage(null);
     setVoiceWarning(null);
     try {
-      localStorage.removeItem('voicesahay.history');
+      localStorage.removeItem('suvidhaai.history');
     } catch {
       // Ignore
     }
@@ -440,7 +440,7 @@ export function useVoiceAssistant({
   useEffect(() => {
     if (saveHistory) {
       try {
-        const stored = localStorage.getItem('voicesahay.history');
+        const stored = localStorage.getItem('suvidhaai.history');
         if (stored && messagesRef.current.length === 0) {
           const parsed = JSON.parse(stored) as ConversationMessage[];
           if (Array.isArray(parsed)) setMessages(parsed);

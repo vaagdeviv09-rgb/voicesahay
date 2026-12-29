@@ -23,7 +23,7 @@ export function VoiceAssistantPage() {
         <div className="mb-8 text-center">
           <div className="inline-flex items-center gap-2 rounded-full bg-forest-light px-3.5 py-1 text-xs font-semibold text-forest">
             <Mic className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Talk to VoiceSahay</span>
+            <span>Talk to Suvidha Ai</span>
           </div>
           <h1 className="mt-3 text-3xl font-bold tracking-tight text-pine sm:text-4xl">
             Your voice-first government guide

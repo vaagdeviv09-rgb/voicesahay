@@ -29,13 +29,13 @@ export function Navbar() {
         <Link
           to="/"
           className="flex items-center gap-3 text-pine hover:opacity-90 transition-opacity"
-          aria-label="VoiceSahay Home"
+          aria-label="Suvidha Ai Home"
         >
           <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-forest text-white shadow-soft">
             <Mic className="h-5 w-5" aria-hidden="true" />
           </span>
           <span className="text-xl font-bold tracking-tight text-pine">
-            Voice<span className="text-forest">Sahay</span>
+            Suvidha <span className="text-forest">Ai</span>
           </span>
         </Link>
 

@@ -1,8 +1,8 @@
-# VoiceSahay
+# Suvidha Ai
 
 **Government Help. Just a Conversation Away.**
 
-VoiceSahay is a modern, accessible, multilingual, **voice-first AI platform** helping:
+Suvidha Ai is a modern, accessible, multilingual, **voice-first AI platform** helping:
 - **Senior Citizens**
 - **Women**
 - **Parents and Guardians of Children with Disabilities**
@@ -45,7 +45,7 @@ npm run dev
 npm run dev:api
 ```
 
-> Without the local API server or API keys, VoiceSahay automatically runs in **Demo Mode (Verified Data)** so you can demonstrate every voice flow right away.
+> Without the local API server or API keys, Suvidha Ai automatically runs in **Demo Mode (Verified Data)** so you can demonstrate every voice flow right away.
 
 ## 3. Configure API Keys (Optional Live AI)
 
@@ -70,14 +70,14 @@ Set **one** server-side LLM key (never prefix with `VITE_`):
 3. Seed the `schemes` table with your verified scheme records (matching the JSONB structure in `src/data/schemes.ts`).
 4. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` to `.env.local` (and Vercel environment variables).
 
-If Supabase credentials are omitted, VoiceSahay uses the embedded verified catalog in `src/data/schemes.ts`.
+If Supabase credentials are omitted, Suvidha Ai uses the embedded verified catalog in `src/data/schemes.ts`.
 
 ## 5. Push to GitHub
 
 ```bash
 git init
 git add .
-git commit -m "feat: initial VoiceSahay accessible voice-first AI platform"
+git commit -m "feat: initial Suvidha Ai accessible voice-first AI platform"
 git branch -M main
 git remote add origin https://github.com/<your-username>/voicesahay.git
 git push -u origin main
@@ -127,5 +127,5 @@ voicesahay/
 ## Browser Voice Support Note
 
 - Best experienced in **Google Chrome** or **Microsoft Edge** for native Web Speech Recognition (`en-IN`, `te-IN`, `hi-IN`).
-- In browsers without speech recognition or when microphone permission is denied, VoiceSahay shows a clear message and provides a secondary accessible text input so no user is blocked.
+- In browsers without speech recognition or when microphone permission is denied, Suvidha Ai shows a clear message and provides a secondary accessible text input so no user is blocked.
 - Spoken Telugu/Hindi voice playback quality depends on the voices installed on the user's operating system/device.

@@ -12,13 +12,13 @@ interface AppContextValue {
   health: HealthStatus;
 }
 
-const STORAGE_LANG_KEY = 'voicesahay.lang';
-const STORAGE_A11Y_KEY = 'voicesahay.a11y';
+const STORAGE_LANG_KEY = 'suvidhaai.lang';
+const STORAGE_A11Y_KEY = 'suvidhaai.a11y';
 
 const defaultHealth: HealthStatus = {
   status: 'ok',
   aiMode: 'demo',
-  aiProvider: 'VoiceSahay Verified RAG Demo Mode',
+  aiProvider: 'Suvidha Ai Verified RAG Demo Mode',
   supabaseConfigured: false,
   schemesCount: 18,
   lastUpdated: '2026-12-30',

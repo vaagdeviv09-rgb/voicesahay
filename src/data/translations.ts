@@ -28,12 +28,12 @@ export const UI_COPY = {
         'Speak in your language. Understand your rights. Discover the benefits and support available to you.',
       primaryCta: 'Start Talking',
       secondaryCta: 'Explore Schemes',
-      demoHint: 'Tap to hear how VoiceSahay works',
+      demoHint: 'Tap to hear how Suvidha Ai works',
     },
-    audiencesTitle: 'Who VoiceSahay Helps',
+    audiencesTitle: 'Who Suvidha Ai Helps',
     audiencesSubtitle:
       'Clear, spoken guidance tailored for citizens who should never have to struggle with confusing forms or complex portals.',
-    howTitle: 'How VoiceSahay Helps',
+    howTitle: 'How Suvidha Ai Helps',
     howSubtitle: 'Three calm, simple steps from a spoken question to verified official next steps.',
     steps: [
       {
@@ -42,7 +42,7 @@ export const UI_COPY = {
       },
       {
         title: 'Understand',
-        description: 'VoiceSahay searches verified government scheme data and asks only simple follow-up questions.',
+        description: 'Suvidha Ai searches verified government scheme data and asks only simple follow-up questions.',
       },
       {
         title: 'Get Guidance',
@@ -67,7 +67,7 @@ export const UI_COPY = {
       repeat: 'Repeat answer',
       typeInstead: 'Type a question instead (accessibility option)',
       send: 'Ask',
-      aiDisclaimer: 'VoiceSahay is an AI guide — not an official government representative. Never share OTPs, bank PINs, or Aadhaar authentication credentials.',
+      aiDisclaimer: 'Suvidha Ai is an AI guide — not an official government representative. Never share OTPs, bank PINs, or Aadhaar authentication credentials.',
     },
   },
   te: {
@@ -86,12 +86,12 @@ export const UI_COPY = {
         'మీ భాషలో మాట్లాడండి. మీ హక్కులను తెలుసుకోండి. మీకు అందుబాటులో ఉన్న ప్రభుత్వ ప్రయోజనాలను కనుగొనండి.',
       primaryCta: 'మాట్లాడటం ప్రారంభించండి',
       secondaryCta: 'పథకాలు చూడండి',
-      demoHint: 'VoiceSahay ఎలా పనిచేస్తుందో వినడానికి నొక్కండి',
+      demoHint: 'Suvidha Ai ఎలా పనిచేస్తుందో వినడానికి నొక్కండి',
     },
-    audiencesTitle: 'VoiceSahay ఎవరికి సహాయం చేస్తుంది',
+    audiencesTitle: 'Suvidha Ai ఎవరికి సహాయం చేస్తుంది',
     audiencesSubtitle:
       'కష్టమైన ఫారమ్‌లు లేదా క్లిష్టమైన వెబ్‌సైట్ల అవసరం లేకుండా అందరికీ స్పష్టమైన వాయిస్ మార్గదర్శనం.',
-    howTitle: 'VoiceSahay ఎలా సహాయం చేస్తుంది',
+    howTitle: 'Suvidha Ai ఎలా సహాయం చేస్తుంది',
     howSubtitle: 'మీ ప్రశ్న నుండి అధికారిక తదుపరి దశల వరకు కేవలం మూడు సులభమైన దశలు.',
     steps: [
       {
@@ -100,7 +100,7 @@ export const UI_COPY = {
       },
       {
         title: 'అర్థం చేసుకోండి',
-        description: 'VoiceSahay ధృవీకరించిన ప్రభుత్వ పథకాల సమాచారాన్ని శోధించి సులభమైన తదుపరి ప్రశ్నలను అడుగుతుంది.',
+        description: 'Suvidha Ai ధృవీకరించిన ప్రభుత్వ పథకాల సమాచారాన్ని శోధించి సులభమైన తదుపరి ప్రశ్నలను అడుగుతుంది.',
       },
       {
         title: 'మార్గదర్శనం పొందండి',
@@ -124,7 +124,7 @@ export const UI_COPY = {
       repeat: 'మళ్లీ వినండి',
       typeInstead: 'బదులుగా టైప్ చేయండి (యాక్సెసిబిలిటీ ఎంపిక)',
       send: 'అడగండి',
-      aiDisclaimer: 'VoiceSahay ఒక AI సహాయకుడు — అధికారిక ప్రభుత్వ ప్రతినిధి కాదు. OTPలు, బ్యాంక్ PINలు లేదా ఆధార్ ధృవీకరణ వివరాలను ఎప్పుడూ పంచుకోవద్దు.',
+      aiDisclaimer: 'Suvidha Ai ఒక AI సహాయకుడు — అధికారిక ప్రభుత్వ ప్రతినిధి కాదు. OTPలు, బ్యాంక్ PINలు లేదా ఆధార్ ధృవీకరణ వివరాలను ఎప్పుడూ పంచుకోవద్దు.',
     },
   },
   hi: {
@@ -143,12 +143,12 @@ export const UI_COPY = {
         'अपनी भाषा में बोलें। अपने अधिकार समझें। अपने लिए उपलब्ध लाभ और सहायता खोजें।',
       primaryCta: 'बातचीत शुरू करें',
       secondaryCta: 'योजनाएं देखें',
-      demoHint: 'VoiceSahay कैसे काम करता है, सुनने के लिए टैप करें',
+      demoHint: 'Suvidha Ai कैसे काम करता है, सुनने के लिए टैप करें',
     },
-    audiencesTitle: 'VoiceSahay किनकी मदद करता है',
+    audiencesTitle: 'Suvidha Ai किनकी मदद करता है',
     audiencesSubtitle:
       'जटिल वेबसाइटों और लंबे फॉर्म की परेशानी के बिना सरल और स्पष्ट आवाज़ में मार्गदर्शन।',
-    howTitle: 'VoiceSahay कैसे मदद करता है',
+    howTitle: 'Suvidha Ai कैसे मदद करता है',
     howSubtitle: 'आपके सवाल से आधिकारिक अगले कदम तक तीन सरल चरण।',
     steps: [
       {
@@ -157,7 +157,7 @@ export const UI_COPY = {
       },
       {
         title: 'समझें',
-        description: 'VoiceSahay सत्यापित सरकारी जानकारी खोजता है और केवल सरल अगले सवाल पूछता है।',
+        description: 'Suvidha Ai सत्यापित सरकारी जानकारी खोजता है और केवल सरल अगले सवाल पूछता है।',
       },
       {
         title: 'मार्गदर्शन पाएं',
@@ -181,7 +181,7 @@ export const UI_COPY = {
       repeat: 'दोहराएं',
       typeInstead: 'बोलने के बजाय लिखें (सुगम्यता विकल्प)',
       send: 'पूछें',
-      aiDisclaimer: 'VoiceSahay एक AI सहायक है — आधिकारिक सरकारी प्रतिनिधि नहीं। OTP, बैंक PIN या आधार प्रमाणीकरण विवरण कभी साझा न करें।',
+      aiDisclaimer: 'Suvidha Ai एक AI सहायक है — आधिकारिक सरकारी प्रतिनिधि नहीं। OTP, बैंक PIN या आधार प्रमाणीकरण विवरण कभी साझा न करें।',
     },
   },
 } as const;

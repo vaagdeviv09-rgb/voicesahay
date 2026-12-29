@@ -1,5 +1,5 @@
 -- ============================================================================
--- VoiceSahay — Supabase / PostgreSQL Schema
+-- Suvidha Ai — Supabase / PostgreSQL Schema
 -- Run this SQL in your Supabase SQL Editor to enable live database storage.
 -- ============================================================================
 

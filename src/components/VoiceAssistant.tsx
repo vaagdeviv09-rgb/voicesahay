@@ -187,7 +187,7 @@ export function VoiceAssistant({ initialCategory, initialPrompt }: VoiceAssistan
                 ? 'Interrupt AI and speak your question'
                 : status === 'listening'
                 ? 'Stop listening'
-                : 'Tap to start talking to VoiceSahay'
+                : 'Tap to start talking to Suvidha Ai'
             }
           />
 

@@ -1,8 +1,8 @@
 {
-  "name": "voicesahay",
+  "name": "suvidha-ai",
   "private": true,
   "version": "1.0.0",
-  "description": "VoiceSahay - Government Help. Just a Conversation Away. An accessible, multilingual, voice-first AI platform for discovering Indian government welfare schemes.",
+  "description": "Suvidha Ai - Government Help. Just a Conversation Away. An accessible, multilingual, voice-first AI platform for discovering Indian government welfare schemes.",
   "type": "module",
   "scripts": {
     "dev": "vite",

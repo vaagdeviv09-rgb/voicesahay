@@ -17,7 +17,7 @@ export function Footer() {
                 <Mic className="h-4 w-4" aria-hidden="true" />
               </span>
               <span className="text-lg font-bold tracking-tight">
-                Voice<span className="text-forest">Sahay</span>
+                Suvidha <span className="text-forest">Ai</span>
               </span>
             </Link>
             <p className="mt-3 text-sm leading-relaxed text-pine-muted">
@@ -62,7 +62,7 @@ export function Footer() {
             <ul className="mt-3 space-y-2.5 text-sm text-pine-muted">
               <li>
                 <Link to="/talk" className="hover:text-forest transition-colors">
-                  Talk to VoiceSahay
+                  Talk to Suvidha Ai
                 </Link>
               </li>
               <li>
@@ -109,7 +109,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-3 border-t border-mist-border pt-6 text-xs text-pine-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} VoiceSahay. Built for accessible public welfare guidance.</p>
+          <p>© {new Date().getFullYear()} Suvidha Ai. Built for accessible public welfare guidance.</p>
           <p>Always verify eligibility, amounts, and deadlines on official .gov.in / .nic.in portals.</p>
         </div>
       </div>

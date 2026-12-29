@@ -229,7 +229,7 @@ export function Schemes() {
             {dataSource === 'supabase'
               ? 'Supabase PostgreSQL'
               : dataSource === 'api'
-              ? 'VoiceSahay API'
+              ? 'Suvidha Ai API'
               : 'Embedded Verified Catalog'}
           </span>
         </p>
@@ -246,7 +246,7 @@ export function Schemes() {
         <div className="mt-8 rounded-2xl border border-mist-border bg-mist-soft p-10 text-center">
           <p className="text-lg font-semibold text-pine">No exact matches found</p>
           <p className="mt-2 text-sm text-pine-muted">
-            Try clearing one or more filters, or ask VoiceSahay directly to guide you.
+            Try clearing one or more filters, or ask Suvidha Ai directly to guide you.
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-3">
             <button
@@ -261,7 +261,7 @@ export function Schemes() {
               className="inline-flex h-11 items-center gap-2 rounded-lg bg-forest px-5 text-sm font-semibold text-white hover:bg-forest-dark"
             >
               <Mic className="h-4 w-4" aria-hidden="true" />
-              Ask VoiceSahay
+              Ask Suvidha Ai
             </Link>
           </div>
         </div>

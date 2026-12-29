@@ -34,10 +34,10 @@ export function Home() {
     setPreviewPlaying(true);
     void speakTextSmart(
       language === 'te'
-        ? 'నమస్కారం. నేను VoiceSahay. మీరు ఏ ప్రభుత్వ పథకం గురించి తెలుసుకోవాలనుకుంటున్నారు? మాట్లాడటానికి స్టార్ట్ టాకింగ్ బటన్ నొక్కండి.'
+        ? 'నమస్కారం. నేను Suvidha Ai. మీరు ఏ ప్రభుత్వ పథకం గురించి తెలుసుకోవాలనుకుంటున్నారు? మాట్లాడటానికి స్టార్ట్ టాకింగ్ బటన్ నొక్కండి.'
         : language === 'hi'
-        ? 'नमस्ते। मैं VoiceSahay हूँ। आप किस सरकारी योजना के बारे में जानना चाहते हैं? बातचीत शुरू करने के लिए स्टार्ट टॉकिंग बटन दबाएं।'
-        : 'Hello. I am VoiceSahay. I help you discover verified government welfare schemes in your own language. Press Start Talking whenever you are ready.',
+        ? 'नमस्ते। मैं Suvidha Ai हूँ। आप किस सरकारी योजना के बारे में जानना चाहते हैं? बातचीत शुरू करने के लिए स्टार्ट टॉकिंग बटन दबाएं।'
+        : 'Hello. I am Suvidha Ai. I help you discover verified government welfare schemes in your own language. Press Start Talking whenever you are ready.',
       language,
       {
         onEnd: () => setPreviewPlaying(false),
@@ -143,7 +143,7 @@ export function Home() {
                 <button
                   type="button"
                   onClick={handleHeroPreview}
-                  aria-label="Play VoiceSahay voice greeting preview"
+                  aria-label="Play Suvidha Ai voice greeting preview"
                   className="relative flex h-28 w-28 items-center justify-center rounded-full bg-forest text-white shadow-voice transition-transform hover:scale-105 active:scale-95"
                 >
                   {previewPlaying && (
@@ -219,7 +219,7 @@ export function Home() {
         </div>
       </section>
 
-      {/* How VoiceSahay Helps */}
+      {/* How Suvidha Ai Helps */}
       <section className="border-y border-mist-border bg-mist-soft">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
@@ -272,7 +272,7 @@ export function Home() {
               Every scheme links directly to official Indian government portals.
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-pine-muted">
-              VoiceSahay never fabricates benefit amounts, deadlines, or payment status. Always verify final eligibility on official portals.
+              Suvidha Ai never fabricates benefit amounts, deadlines, or payment status. Always verify final eligibility on official portals.
             </p>
           </div>
 

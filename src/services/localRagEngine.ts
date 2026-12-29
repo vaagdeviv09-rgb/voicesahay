@@ -125,15 +125,15 @@ export function generateContextualDemoReply(request: ChatRequest): ChatResponse 
   // Safety guard: Never accept OTP / PIN / credentials
   if (SENSITIVE_PATTERN.test(message) && /\b\d{4,6}\b/.test(message)) {
     const replies: Record<Language, string> = {
-      en: 'Please stop and do not share OTPs, bank PINs, passwords, or Aadhaar authentication details with VoiceSahay or anyone over a call. VoiceSahay never needs those details to guide you. Tell me only your state and the type of government help you are looking for.',
-      te: 'దయచేసి OTPలు, బ్యాంక్ PINలు, పాస్‌వర్డ్‌లు లేదా ఆధార్ ధృవీకరణ వివరాలను VoiceSahay తో లేదా ఎవరితోనూ పంచుకోవద్దు. మార్గదర్శనం చేయడానికి మాకు ఆ వివరాలు అవసరం లేదు. దయచేసి మీ రాష్ట్రం మరియు మీకు కావాల్సిన ప్రభుత్వ సహాయం గురించి మాత్రమే చెప్పండి.',
-      hi: 'कृपया रुकें और OTP, बैंक PIN, पासवर्ड या आधार प्रमाणीकरण विवरण VoiceSahay या किसी के भी साथ साझा न करें। मार्गदर्शन के लिए हमें इन विवरणों की आवश्यकता नहीं है। कृपया केवल अपना राज्य और जिस प्रकार की सरकारी मदद चाहिए, वही बताएं।',
+      en: 'Please stop and do not share OTPs, bank PINs, passwords, or Aadhaar authentication details with Suvidha Ai or anyone over a call. Suvidha Ai never needs those details to guide you. Tell me only your state and the type of government help you are looking for.',
+      te: 'దయచేసి OTPలు, బ్యాంక్ PINలు, పాస్‌వర్డ్‌లు లేదా ఆధార్ ధృవీకరణ వివరాలను Suvidha Ai తో లేదా ఎవరితోనూ పంచుకోవద్దు. మార్గదర్శనం చేయడానికి మాకు ఆ వివరాలు అవసరం లేదు. దయచేసి మీ రాష్ట్రం మరియు మీకు కావాల్సిన ప్రభుత్వ సహాయం గురించి మాత్రమే చెప్పండి.',
+      hi: 'कृपया रुकें और OTP, बैंक PIN, पासवर्ड या आधार प्रमाणीकरण विवरण Suvidha Ai या किसी के भी साथ साझा न करें। मार्गदर्शन के लिए हमें इन विवरणों की आवश्यकता नहीं है। कृपया केवल अपना राज्य और जिस प्रकार की सरकारी मदद चाहिए, वही बताएं।',
     };
     return {
       reply: replies[language],
       language,
       mode: 'demo',
-      provider: 'VoiceSahay Verified RAG Guide (Demo Mode)',
+      provider: 'Suvidha Ai Verified RAG Guide (Demo Mode)',
       recommendedSchemes: [],
       followUpSuggestions:
         language === 'te'
@@ -180,7 +180,7 @@ export function generateContextualDemoReply(request: ChatRequest): ChatResponse 
       reply: docReply[language],
       language,
       mode: 'demo',
-      provider: 'VoiceSahay Verified RAG Guide (Demo Mode)',
+      provider: 'Suvidha Ai Verified RAG Guide (Demo Mode)',
       recommendedSchemes: toRefs(
         retrieveRelevantSchemes(`pension ${detectedState ?? ''}`, detectedState, detectedCategory, 2),
         language
@@ -213,7 +213,7 @@ export function generateContextualDemoReply(request: ChatRequest): ChatResponse 
         reply: replyMap[language],
         language,
         mode: 'demo',
-        provider: 'VoiceSahay Verified RAG Guide (Demo Mode)',
+        provider: 'Suvidha Ai Verified RAG Guide (Demo Mode)',
         recommendedSchemes: toRefs(pensionSchemes, language),
         followUpSuggestions:
           language === 'te'
@@ -242,7 +242,7 @@ export function generateContextualDemoReply(request: ChatRequest): ChatResponse 
       reply: replyMap[language],
       language,
       mode: 'demo',
-      provider: 'VoiceSahay Verified RAG Guide (Demo Mode)',
+      provider: 'Suvidha Ai Verified RAG Guide (Demo Mode)',
       recommendedSchemes: toRefs(pensionSchemes, language),
       followUpSuggestions:
         language === 'te'
@@ -269,7 +269,7 @@ export function generateContextualDemoReply(request: ChatRequest): ChatResponse 
       reply: replyMap[language],
       language,
       mode: 'demo',
-      provider: 'VoiceSahay Verified RAG Guide (Demo Mode)',
+      provider: 'Suvidha Ai Verified RAG Guide (Demo Mode)',
       recommendedSchemes: toRefs(schemes, language),
       followUpSuggestions:
         language === 'te'
@@ -294,7 +294,7 @@ export function generateContextualDemoReply(request: ChatRequest): ChatResponse 
         reply: replyMap[language],
         language,
         mode: 'demo',
-        provider: 'VoiceSahay Verified RAG Guide (Demo Mode)',
+        provider: 'Suvidha Ai Verified RAG Guide (Demo Mode)',
         recommendedSchemes: toRefs(schemes, language),
         followUpSuggestions:
           language === 'te'
@@ -315,7 +315,7 @@ export function generateContextualDemoReply(request: ChatRequest): ChatResponse 
       reply: replyMap[language],
       language,
       mode: 'demo',
-      provider: 'VoiceSahay Verified RAG Guide (Demo Mode)',
+      provider: 'Suvidha Ai Verified RAG Guide (Demo Mode)',
       recommendedSchemes: toRefs(schemes, language),
       followUpSuggestions:
         language === 'te'
@@ -340,7 +340,7 @@ export function generateContextualDemoReply(request: ChatRequest): ChatResponse 
       reply: replyMap[language],
       language,
       mode: 'demo',
-      provider: 'VoiceSahay Verified RAG Guide (Demo Mode)',
+      provider: 'Suvidha Ai Verified RAG Guide (Demo Mode)',
       recommendedSchemes: toRefs(schemes, language),
       followUpSuggestions:
         language === 'te'
@@ -364,7 +364,7 @@ export function generateContextualDemoReply(request: ChatRequest): ChatResponse 
       reply: replyMap[language],
       language,
       mode: 'demo',
-      provider: 'VoiceSahay Verified RAG Guide (Demo Mode)',
+      provider: 'Suvidha Ai Verified RAG Guide (Demo Mode)',
       recommendedSchemes: toRefs(matched, language),
       followUpSuggestions:
         language === 'te'
@@ -376,16 +376,16 @@ export function generateContextualDemoReply(request: ChatRequest): ChatResponse 
   }
 
   const defaultReply: Record<Language, string> = {
-    en: 'Hello, I am VoiceSahay, your AI government assistance guide. I can help you explore verified pensions, women’s welfare, scholarships, healthcare, and disability benefits. To begin, tell me in your own words who needs help — for example, a senior citizen, a woman, a child with a disability, or a person with a disability.',
-    te: 'నమస్కారం, నేను VoiceSahay — మీ AI ప్రభుత్వ సహాయ మార్గదర్శిని. పెన్షన్లు, మహిళా సంక్షేమం, స్కాలర్‌షిప్‌లు, ఆరోగ్య బీమా మరియు వైకల్య ప్రయోజనాల గురించి నేను సులభంగా వివరించగలను. ముందుగా ఎవరికి సహాయం కావాలో చెప్పండి — ఉదాహరణకు సీనియర్ సిటిజన్, మహిళ, దివ్యాంగ బిడ్డ, లేదా దివ్యాంగ వ్యక్తి.',
-    hi: 'नमस्ते, मैं VoiceSahay हूँ — आपका AI सरकारी सहायता मार्गदर्शक। मैं आपको सत्यापित पेंशन, महिला कल्याण, छात्रवृत्ति, स्वास्थ्य बीमा और दिव्यांग लाभ खोजने में मदद कर सकता हूँ। शुरू करने के लिए बताएं कि किसे मदद चाहिए — जैसे वरिष्ठ नागरिक, महिला, दिव्यांग बच्चा या दिव्यांग व्यक्ति।',
+    en: 'Hello, I am Suvidha Ai, your AI government assistance guide. I can help you explore verified pensions, women’s welfare, scholarships, healthcare, and disability benefits. To begin, tell me in your own words who needs help — for example, a senior citizen, a woman, a child with a disability, or a person with a disability.',
+    te: 'నమస్కారం, నేను Suvidha Ai — మీ AI ప్రభుత్వ సహాయ మార్గదర్శిని. పెన్షన్లు, మహిళా సంక్షేమం, స్కాలర్‌షిప్‌లు, ఆరోగ్య బీమా మరియు వైకల్య ప్రయోజనాల గురించి నేను సులభంగా వివరించగలను. ముందుగా ఎవరికి సహాయం కావాలో చెప్పండి — ఉదాహరణకు సీనియర్ సిటిజన్, మహిళ, దివ్యాంగ బిడ్డ, లేదా దివ్యాంగ వ్యక్తి.',
+    hi: 'नमस्ते, मैं Suvidha Ai हूँ — आपका AI सरकारी सहायता मार्गदर्शक। मैं आपको सत्यापित पेंशन, महिला कल्याण, छात्रवृत्ति, स्वास्थ्य बीमा और दिव्यांग लाभ खोजने में मदद कर सकता हूँ। शुरू करने के लिए बताएं कि किसे मदद चाहिए — जैसे वरिष्ठ नागरिक, महिला, दिव्यांग बच्चा या दिव्यांग व्यक्ति।',
   };
 
   return {
     reply: defaultReply[language],
     language,
     mode: 'demo',
-    provider: 'VoiceSahay Verified RAG Guide (Demo Mode)',
+    provider: 'Suvidha Ai Verified RAG Guide (Demo Mode)',
     recommendedSchemes: [],
     followUpSuggestions:
       language === 'te'

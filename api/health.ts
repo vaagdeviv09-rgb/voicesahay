@@ -30,7 +30,7 @@ export default async function handler(_req: ApiRequest, res: ApiResponse) {
       ? 'Google Gemini + Verified RAG'
       : hasOpenAI
       ? 'OpenAI + Verified RAG'
-      : 'VoiceSahay Verified RAG Demo Mode',
+      : 'Suvidha Ai Verified RAG Demo Mode',
     sarvamConfigured: hasSarvam,
     ttsProvider: hasSarvam ? 'Sarvam AI Bulbul (Indian Voices)' : 'Browser Speech Synthesis',
     supabaseConfigured: hasSupabase,

@@ -10,7 +10,7 @@ export function PrivacyAccessibility() {
         Your privacy and dignity come first.
       </h1>
       <p className="mt-4 text-base leading-relaxed text-pine-muted">
-        VoiceSahay is built with strict privacy-by-design and accessibility-first standards so senior citizens, women, and persons with disabilities can use it safely and comfortably.
+        Suvidha Ai is built with strict privacy-by-design and accessibility-first standards so senior citizens, women, and persons with disabilities can use it safely and comfortably.
       </p>
 
       <div className="mt-10 space-y-6">
@@ -20,7 +20,7 @@ export function PrivacyAccessibility() {
             <h2>AI Identity Disclaimer</h2>
           </div>
           <p className="mt-3 text-sm leading-relaxed text-pine-soft">
-            VoiceSahay is an AI-powered informational guide. It is <strong>not</strong> an official government department, portal, or representative. It cannot submit applications, check personal payment status, or guarantee eligibility decisions. Always verify final rules on official <code className="rounded bg-mist px-1.5 py-0.5 text-xs">.gov.in</code> / <code className="rounded bg-mist px-1.5 py-0.5 text-xs">.nic.in</code> websites.
+            Suvidha Ai is an AI-powered informational guide. It is <strong>not</strong> an official government department, portal, or representative. It cannot submit applications, check personal payment status, or guarantee eligibility decisions. Always verify final rules on official <code className="rounded bg-mist px-1.5 py-0.5 text-xs">.gov.in</code> / <code className="rounded bg-mist px-1.5 py-0.5 text-xs">.nic.in</code> websites.
           </p>
         </section>
 
@@ -30,7 +30,7 @@ export function PrivacyAccessibility() {
             <h2>Microphone Permission &amp; Audio Handling</h2>
           </div>
           <p className="mt-3 text-sm leading-relaxed text-pine-soft">
-            VoiceSahay requests microphone permission only after you tap the microphone button. Audio is processed in real time using your browser’s speech recognition API solely to turn your spoken question into text. VoiceSahay does <strong>not</strong> record or store your voice audio by default.
+            Suvidha Ai requests microphone permission only after you tap the microphone button. Audio is processed in real time using your browser’s speech recognition API solely to turn your spoken question into text. Suvidha Ai does <strong>not</strong> record or store your voice audio by default.
           </p>
         </section>
 

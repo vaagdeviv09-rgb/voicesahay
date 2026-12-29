@@ -38,7 +38,7 @@ export function SeniorCitizens() {
         <div className="mt-6 flex items-start gap-2 text-xs text-pine-soft">
           <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-forest" aria-hidden="true" />
           <span>
-            VoiceSahay cannot view personal bank or pension payment status. Always verify live payment status on your state portal or at your local office.
+            Suvidha Ai cannot view personal bank or pension payment status. Always verify live payment status on your state portal or at your local office.
           </span>
         </div>
       </div>

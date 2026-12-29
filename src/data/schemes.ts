@@ -749,7 +749,7 @@ export const VERIFIED_SCHEMES: GovernmentScheme[] = [
     officialUrl: 'https://sspensions.ap.gov.in/',
     contactInfo: 'Visit your local Village / Ward Secretariat or check sspensions.ap.gov.in.',
     lastVerified: '2026-12-30',
-    verificationNote: 'Individual payment status cannot be checked by VoiceSahay — contact your Village/Ward Secretariat or sspensions.ap.gov.in.',
+    verificationNote: 'Individual payment status cannot be checked by Suvidha Ai — contact your Village/Ward Secretariat or sspensions.ap.gov.in.',
     keywords: ['andhra pradesh', 'ap', 'ntr bharosa', 'pension', 'sadarem', 'ఆంధ్రప్రదేశ్', 'ఎన్టీఆర్ భరోసా', 'పెన్షన్', 'आंध्र प्रदेश'],
   },
   {

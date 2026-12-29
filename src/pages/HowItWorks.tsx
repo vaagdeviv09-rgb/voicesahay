@@ -21,7 +21,7 @@ export function HowItWorks() {
       number: '02',
       title: 'Smart follow-up questions in your language',
       description:
-        'VoiceSahay detects your need — whether it is a delayed pension, maternity benefit, or disability scholarship — and asks one simple follow-up question at a time to narrow down relevant schemes.',
+        'Suvidha Ai detects your need — whether it is a delayed pension, maternity benefit, or disability scholarship — and asks one simple follow-up question at a time to narrow down relevant schemes.',
       icon: Globe,
     },
     {
@@ -50,7 +50,7 @@ export function HowItWorks() {
           Designed to feel like a calm, helpful phone call.
         </h1>
         <p className="mt-4 text-base leading-relaxed text-pine-muted">
-          Government welfare portals contain valuable information, but navigating dozens of pages is overwhelming for many citizens. VoiceSahay turns discovery into a simple voice conversation.
+          Government welfare portals contain valuable information, but navigating dozens of pages is overwhelming for many citizens. Suvidha Ai turns discovery into a simple voice conversation.
         </p>
       </div>
 
@@ -83,7 +83,7 @@ export function HowItWorks() {
           <span>Built with Retrieval-Augmented Guidance (RAG)</span>
         </div>
         <h2 className="mt-2 text-2xl font-bold text-pine">
-          Why VoiceSahay refuses to guess
+          Why Suvidha Ai refuses to guess
         </h2>
         <ul className="mt-4 space-y-2.5 text-sm text-pine-soft">
           <li className="flex items-start gap-2.5">
@@ -106,7 +106,7 @@ export function HowItWorks() {
             className="inline-flex h-12 items-center gap-2 rounded-xl bg-forest px-6 text-sm font-semibold text-white hover:bg-forest-dark transition-colors"
           >
             <Mic className="h-4 w-4" aria-hidden="true" />
-            Try VoiceSahay Now
+            Try Suvidha Ai Now
           </Link>
         </div>
       </div>

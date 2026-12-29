@@ -10,13 +10,13 @@ export function About() {
     <div className="mx-auto max-w-5xl px-4 py-14 sm:px-6 lg:px-8">
       <div className="max-w-2xl">
         <p className="text-xs font-semibold uppercase tracking-wider text-forest">
-          About VoiceSahay
+          About Suvidha Ai
         </p>
         <h1 className="mt-2 text-3xl font-bold tracking-tight text-pine sm:text-4xl">
           Making public welfare truly accessible through voice.
         </h1>
         <p className="mt-4 text-base leading-relaxed text-pine-muted">
-          Millions of eligible citizens — especially senior citizens, women managing households, parents of children with disabilities, and persons with disabilities — miss out on benefits simply because digital portals feel complicated. VoiceSahay replaces cluttered menus with a calm, multilingual conversation.
+          Millions of eligible citizens — especially senior citizens, women managing households, parents of children with disabilities, and persons with disabilities — miss out on benefits simply because digital portals feel complicated. Suvidha Ai replaces cluttered menus with a calm, multilingual conversation.
         </p>
       </div>
 
@@ -33,7 +33,7 @@ export function About() {
           <ShieldCheck className="h-6 w-6 text-forest" aria-hidden="true" />
           <h2 className="mt-4 text-lg font-semibold text-pine">Honest &amp; Transparent AI</h2>
           <p className="mt-2 text-sm leading-relaxed text-pine-muted">
-            VoiceSahay is an independent AI information guide. We clearly identify demo vs. live AI modes, link every scheme to official government websites, and never collect sensitive authentication secrets.
+            Suvidha Ai is an independent AI information guide. We clearly identify demo vs. live AI modes, link every scheme to official government websites, and never collect sensitive authentication secrets.
           </p>
         </div>
       </div>

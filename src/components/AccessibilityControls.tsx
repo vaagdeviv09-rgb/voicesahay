@@ -10,7 +10,7 @@ export function AccessibilityControls() {
 
   const handleReadPage = () => {
     const main = document.getElementById('main-content');
-    const summary = main?.querySelector('h1')?.textContent || 'Welcome to VoiceSahay.';
+    const summary = main?.querySelector('h1')?.textContent || 'Welcome to Suvidha Ai.';
     const sub = main?.querySelector('p')?.textContent || '';
     void speakTextSmart(`${summary}. ${sub}`, language);
   };
