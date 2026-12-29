@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-muted: #eff1f6;
+  --bg-subtle: #f7f8fb;
+  --text-primary: #1c2b27;
+  --text-secondary: #4a5d57;
+  --brand-primary: #0b835c;
+  --brand-dark: #086b4b;
+  --brand-light: #e6f4ef;
+  --border-soft: #dfe3ec;
+  font-size: 16px;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Inter', 'Noto Sans Telugu', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+/* Adjustable font sizes for senior citizens and low-vision users */
+html[data-font-scale='normal'] {
+  font-size: 16px;
+}
+html[data-font-scale='large'] {
+  font-size: 18px;
+}
+html[data-font-scale='xlarge'] {
+  font-size: 20px;
+}
+
+/* High contrast accessibility mode */
+html[data-high-contrast='true'] {
+  --bg-page: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-muted: #f2f2f2;
+  --bg-subtle: #fafafa;
+  --text-primary: #000000;
+  --text-secondary: #1a1a1a;
+  --brand-primary: #054d36;
+  --brand-dark: #033525;
+  --brand-light: #d7efe6;
+  --border-soft: #1c2b27;
+}
+
+html[data-high-contrast='true'] body {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+html[data-high-contrast='true'] a,
+html[data-high-contrast='true'] button {
+  outline-offset: 3px;
+}
+
+html[data-high-contrast='true'] .border,
+html[data-high-contrast='true'] .border-mist-border {
+  border-color: #1c2b27 !important;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html[data-reduced-motion='true'] *,
+html[data-reduced-motion='true'] *::before,
+html[data-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Accessible keyboard focus indicators */
+:focus-visible {
+  outline: 3px solid #0b835c;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Skip to main content link */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  background-color: #1c2b27;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Clean custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f7f8fb;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5ccd8;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9aa5b5;
+}
